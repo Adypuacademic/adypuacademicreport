@@ -27,8 +27,8 @@
   let activePieChart = null;
   let globalRawData = [];
   let currentMonthData = [];
-  let monthData = { May: [], June: [], July: [], August: [], September: [], October: [] };
-  let activeMonth = 'October';
+  let monthData = { May: [], June: [], July: [], August: [], September: [], October: [], November: [] };
+  let activeMonth = 'November';
   // Months still loading (filled by data-loader.js); switchMonth and Compare wait on these
   const monthLoads = {};
 
@@ -109,6 +109,7 @@
   // hides for months without an entry.
   // ------------------------------------------
   const OCT_NEWSLETTER = 'assets/documents/adypu-newsletter-october-2026.pdf';
+  const NOV_NEWSLETTER = 'assets/documents/adypu-newsletter-november-2026.pdf';
   const MONTHLY_ACTIVITY = {
     'activities-section': {
       August: [
@@ -117,6 +118,9 @@
       ],
       October: [
         { name: 'ADYPU Newsletter', doc: OCT_NEWSLETTER }
+      ],
+      November: [
+        { name: 'ADYPU Newsletter', doc: NOV_NEWSLETTER }
       ]
     }
   };
@@ -145,6 +149,10 @@
     October: {
       'Student Achievement': 'assets/documents/student-corner-oct-2026.pdf',
       'Incubator': 'assets/documents/incubator-activity-oct-2026.pdf'
+    },
+    November: {
+      'Student Achievement': 'assets/documents/student-corner-nov-2026.pdf',
+      'Faculty Achievement': 'assets/documents/research-milestones-nov-2026.pdf'
     }
   };
   const monthDoc = card => (MONTH_DOCS[activeMonth] || {})[card];
@@ -214,6 +222,20 @@
       { src: 'assets/images/indian-kart-racing-oct-2026.jpeg', title: 'Indian Kart Racing 2026: Endurance Runner-Up, Rs 95,000 Prize Money', date: '13 October 2026', doc: OCT_NEWSLETTER, page: 17 },
       { src: 'assets/images/yerawada-bhoomi-poojan-oct-2026.jpeg', title: 'Bhoomi Poojan for the Prison Industry Sales Centre, Yerawada Jail', date: '22 October 2026', doc: OCT_NEWSLETTER, page: 11 },
       { src: 'assets/images/pitch-room-oct-2026.jpeg', title: 'The Pitch Room at ADYPU Incubator', date: '26 October 2026', doc: OCT_NEWSLETTER, page: 20 }
+    ],
+    // Cropped from the November newsletter; slides open the newsletter on their page
+    November: [
+      { src: 'assets/images/viksit-bharat-samvidhan-diwas-nov-2026.jpg', title: 'Viksit Bharat Yuva Samvad: Samvidhan Diwas Edition', date: '26 November 2026', doc: NOV_NEWSLETTER, page: 14 },
+      { src: 'assets/images/constitution-day-nov-2026.jpg', title: 'Constitution Day Celebration', date: '26 November 2026', doc: NOV_NEWSLETTER, page: 10 },
+      { src: 'assets/images/blood-donation-camp-nov-2026.jpg', title: 'NSS Blood Donation Camp: 415 Blood Bags Collected', date: '2 November 2026', doc: NOV_NEWSLETTER, page: 22 },
+      { src: 'assets/images/design-unfold-nov-2026.jpg', title: 'Design Unfold: Creativity Meets Entrepreneurship', date: '3 November 2026', doc: NOV_NEWSLETTER, page: 13 },
+      { src: 'assets/images/law-yerawada-prison-visit-nov-2026.jpg', title: 'School of Law Visit to Yerawada Central Prison', date: '27 November 2026', doc: NOV_NEWSLETTER, page: 14 },
+      { src: 'assets/images/highway-planning-session-nov-2026.jpg', title: 'Session on Highway Planning, Design and Construction', date: '23 to 24 November 2026', doc: NOV_NEWSLETTER, page: 12 },
+      { src: 'assets/images/icn-goa-super-show-nov-2026.jpg', title: 'Pranay Mankar: 3rd Place at the ICN Goa Super-show', date: '30 October to 1 November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 25 },
+      { src: 'assets/images/west-zone-chess-nov-2026.jpg', title: 'West Zone Inter-University Chess (Men), Apex University, Jaipur', date: '24 to 28 November 2026', doc: NOV_NEWSLETTER, page: 25 },
+      { src: 'assets/images/west-zone-kabaddi-nov-2026.jpg', title: 'West Zone Inter-University Kabaddi (Men), Sagar', date: '13 to 18 November 2026', doc: NOV_NEWSLETTER, page: 24 },
+      { src: 'assets/images/project-aadhaar-diwali-nov-2026.jpg', title: 'NSS Project Aadhaar: Diwali at Matruchaya Balakashram', date: '5 November 2026', doc: NOV_NEWSLETTER, page: 22 },
+      { src: 'assets/images/creative-design-workshop-nov-2026.jpg', title: 'Character Design Workshop for iDoodle Education', date: '22 November 2026', doc: NOV_NEWSLETTER, page: 9 }
     ]
   };
   TOP_GALLERY.June = TOP_GALLERY.May;
@@ -260,6 +282,12 @@
       { src: 'assets/images/vishal-shirsath-icoicet-oct-2026.jpeg', title: 'Dr. Vishal Shirsath: Paper at ICoICET 2026', date: '1 October 2026', doc: OCT_NEWSLETTER, page: 15 },
       { src: 'assets/images/susanta-das-publications-oct-2026.jpeg', title: 'Dr. Susanta Das: Book Chapters with CRC Press and IGI Global', date: 'October 2026', portrait: true, doc: OCT_NEWSLETTER, page: 16 },
       { src: 'assets/images/amol-kasture-we-premier-authors-oct-2026.jpeg', title: 'Dr. Amol B. Kasture: Executive Membership, WE Premier Authors Club', date: '10 October 2026', doc: OCT_NEWSLETTER, page: 22 }
+    ],
+    November: [
+      { src: 'assets/images/multani-maritime-book-nov-2026.jpg', title: 'Sukhvinder Kaur Multani: Book on Maritime Security and Geopolitics in Southeast Asia', date: 'Emerald Publishing, November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 16 },
+      { src: 'assets/images/sedani-robotic-systems-book-nov-2026.jpg', title: 'Dr. C. M. Sedani: Book on Intelligent Robotic Systems for Security and Defence', date: 'Chyren Publication, November 2026', doc: NOV_NEWSLETTER, page: 19 },
+      { src: 'assets/images/sos-quantum-book-chapter-nov-2026.jpg', title: 'School of Science Faculty: Book Chapter with IGI Global', date: 'November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 17 },
+      { src: 'assets/images/soe-scie-q2-paper-nov-2026.jpg', title: 'School of Engineering: Paper in an SCIE-Indexed Q2 Journal', date: '16 November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 19 }
     ]
   };
   BOTTOM_GALLERY.June = BOTTOM_GALLERY.May;
@@ -295,8 +323,8 @@
     renderGallery('carouselTrack2', TOP_GALLERY[month], resetCarousel2);
   }
 
-  // September's and October's slides are staff recognitions, so the heading says so for that month
-  const BOTTOM_GALLERY_TITLE = { September: 'Staff Achievements Gallery', October: 'Staff Achievements Gallery' };
+  // September's to November's slides are staff recognitions, so the heading says so for those months
+  const BOTTOM_GALLERY_TITLE = { September: 'Staff Achievements Gallery', October: 'Staff Achievements Gallery', November: 'Staff Achievements Gallery' };
 
   function renderBottomGallery(month) {
     document.getElementById('bottom-gallery-title').textContent = BOTTOM_GALLERY_TITLE[month] || 'University Achievements Gallery';
@@ -626,7 +654,8 @@
   // ------------------------------------------
   const AUG_NEWSLETTER = 'assets/documents/adypu-newsletter-august-2026.pdf';
   const ACHIEVEMENT_PHOTOS = [
-    { who: 'deepajoshi', text: /EPICS Workshop/i, src: 'assets/images/ach-epics-alliance-jul-2026.jpg', caption: 'EPICS Workshop, Alliance University, Bengaluru' },
+    { who: 'deepajoshi', text: /EPICS Workshop at Alliance/i, src: 'assets/images/ach-epics-alliance-jul-2026.jpg', caption: 'EPICS Workshop, Alliance University, Bengaluru' },
+    { who: 'deepajoshi', text: /EPICS Workshop at JSPM/i, src: 'assets/images/ach-epics-jspm-nov-2026.jpg', caption: 'EPICS Workshop, JSPM Rajarshi Shahu College of Engineering, Pune' },
     { who: 'deepajoshi', text: /QS I-GAUGE/i, src: 'assets/images/ach-qs-igauge-diamond-aug-2026.jpg', caption: 'QS I-GAUGE Diamond Rating, National Summit on AI in Indian Education' }
   ];
   const NEWSLETTER_FEATURES = [
@@ -635,7 +664,13 @@
     { who: 'ayushigodiya', text: /vibration analysis/i, doc: AUG_NEWSLETTER, month: 'August', page: 24 },
     { who: 'tikshatawamborkar', text: /UTTHAN/i, doc: OCT_NEWSLETTER, month: 'October', page: 15 },
     { who: 'susantadas', text: /Nanochemistry|Integration of AI in Pharmaceutical/i, doc: OCT_NEWSLETTER, month: 'October', page: 16 },
-    { who: 'abhilashamane', text: /Pro-Bono/i, doc: OCT_NEWSLETTER, month: 'October', page: 11 }
+    { who: 'abhilashamane', text: /Pro-Bono/i, doc: OCT_NEWSLETTER, month: 'October', page: 11 },
+    { who: 'jyotisinha', text: /Salesforce|Scilab/i, doc: NOV_NEWSLETTER, month: 'November', page: 11 },
+    { who: 'priyankakolhe', text: /Scilab/i, doc: NOV_NEWSLETTER, month: 'November', page: 11 },
+    { who: 'priyankakolhe', text: /Practical Quantum Computing/i, doc: NOV_NEWSLETTER, month: 'November', page: 12 },
+    ...['priyankakolhe', 'krutigharekhan', 'tikshatawamborkar', 'sayalinibe', 'debojyotilahari'].map(who =>
+      ({ who, text: /Identify Research Gaps/i, doc: NOV_NEWSLETTER, month: 'November', page: 17 })),
+    { who: 'susantadas', text: /Environmental Toxicology of Air Pollution|Toxicity of Metal Nanoparticles|Artificial Intelligence in Agriculture|AI Innovation to Social Value|Blockchain-Integrated Machine Learning|Prevention of Cyber Threat|Public Trust in the Age of Misinf/i, doc: NOV_NEWSLETTER, month: 'November', page: 18 }
   ];
   const ACH_DOC_TITLE = { 'Student Achievement': 'Student Achievements', 'Faculty Achievement': 'Faculty Achievements' };
   const personKey = n => String(n || '').toLowerCase().replace(/\b(dr|prof|mr|mrs|ms|asso|assoc|asst|adv|ar)\b\.?/g, '').replace(/[^a-z]/g, '');

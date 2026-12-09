@@ -2,7 +2,7 @@
   // AUTO-LOAD EXCEL/CSV LOGIC (MULTI-SHEET)
   // ------------------------------------------
   document.addEventListener('DOMContentLoaded', () => {
-    const DEFAULT_MONTH = 'October';
+    const DEFAULT_MONTH = 'November';
 
     // May ships as a pre-flattened sheet; June onward are raw chairman reports
     // normalised by JuneAdapter. Add a month by appending one entry here, a tab in
@@ -13,7 +13,8 @@
       { month: 'July', file: 'assets/data/ADYPU_Master_Dashboard_Data_July_2026.xlsx', raw: true },
       { month: 'August', file: 'assets/data/ADYPU_Master_Dashboard_Data_August_2026.xlsx', raw: true },
       { month: 'September', file: 'assets/data/ADYPU_Master_Dashboard_Data_September_2026.xlsx', raw: true },
-      { month: 'October', file: 'assets/data/ADYPU_Master_Dashboard_Data_October_2026.xlsx', raw: true }
+      { month: 'October', file: 'assets/data/ADYPU_Master_Dashboard_Data_October_2026.xlsx', raw: true },
+      { month: 'November', file: 'assets/data/ADYPU_Master_Dashboard_Data_November_2026.xlsx', raw: true }
     ];
 
     const fetchWorkbook = filename =>

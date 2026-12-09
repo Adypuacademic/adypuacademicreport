@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/dashboard.css?v=20261112c">
+<link rel="stylesheet" href="css/dashboard.css?v=20261209">
 </head>
 <body>
 
@@ -108,8 +108,8 @@
           <button class="month-tab" data-month="July" onclick="switchMonth('July')">July</button>
           <button class="month-tab" data-month="August" onclick="switchMonth('August')">August</button>
           <button class="month-tab" data-month="September" onclick="switchMonth('September')">September</button>
-          <button class="month-tab active" data-month="October" onclick="switchMonth('October')">October</button>
-          <button class="month-tab disabled" data-month="November">November</button>
+          <button class="month-tab" data-month="October" onclick="switchMonth('October')">October</button>
+          <button class="month-tab active" data-month="November" onclick="switchMonth('November')">November</button>
           <button class="month-tab disabled" data-month="December">December</button>
           <button class="month-tab disabled" data-month="January">January</button>
           <button class="month-tab disabled" data-month="February">February</button>
@@ -127,6 +127,7 @@
             <option value="August">August</option>
             <option value="September">September</option>
             <option value="October">October</option>
+            <option value="November">November</option>
           </select> vs
           <select id="compareMonth2">
             <option value="">Select Month</option>
@@ -136,6 +137,7 @@
             <option value="August">August</option>
             <option value="September">September</option>
             <option value="October">October</option>
+            <option value="November">November</option>
           </select>
           <button onclick="compareMonths()">Compare</button>
         </div>
@@ -543,14 +545,14 @@
 
 <!-- Load order matters: config -> schools -> carousel -> dashboard -> modals -> reports -> data-loader.
      Plain <script src>, NOT type="module" — inline onclick= handlers need these on window. -->
-<script src="js/config.js?v=20261112c"></script>
-<script src="js/june-adapter.js?v=20261112c"></script>
-<script src="js/schools.js?v=20261112c"></script>
-<script src="js/carousel.js?v=20261112c"></script>
-<script src="js/dashboard.js?v=20261112c"></script>
-<script src="js/modals.js?v=20261112c"></script>
-<script src="js/reports.js?v=20261112c"></script>
-<script src="js/data-loader.js?v=20261112c"></script>
+<script src="js/config.js?v=20261209"></script>
+<script src="js/june-adapter.js?v=20261209"></script>
+<script src="js/schools.js?v=20261209"></script>
+<script src="js/carousel.js?v=20261209"></script>
+<script src="js/dashboard.js?v=20261209"></script>
+<script src="js/modals.js?v=20261209"></script>
+<script src="js/reports.js?v=20261209"></script>
+<script src="js/data-loader.js?v=20261209"></script>
 <!-- "Back to ADYPU Compass" button and feedback note, shared by every ADYPU site. -->
 <script src="https://adypu.pages.dev/embed/compass-link.js" defer></script>
 </body>

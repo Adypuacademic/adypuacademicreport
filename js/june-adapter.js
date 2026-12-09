@@ -42,17 +42,20 @@
     July: { eng: { Target: 2558 } },
     August: { eng: { Target: 2558 } },
     September: { eng: { Target: 2558 } },
-    October: { eng: { Target: 2558 } }
+    October: { eng: { Target: 2558 } },
+    November: { eng: { Target: 2558 } }
   };
 
   // Each month adds three columns (Month Admission / Cumulative / Balance) to the sheet.
   // September's workbook was not extended past August, so it reads August's cumulative.
   // October's workbook adds one block after August's, so October reads that latest cumulative.
-  const CUMULATIVE_COL = { June: 8, July: 11, August: 14, September: 14, October: 17 };
+  // November's adds the October block (Month Admission / Cumulative / Balance at 19-21).
+  const CUMULATIVE_COL = { June: 8, July: 11, August: 14, September: 14, October: 17, November: 20 };
 
   // Partners adds one "<Month> Month Admission" column per month, May sitting at index 4.
   // October's Partners sheet has no October column yet, so October reads September's.
-  const PARTNERS_COL = { June: 5, July: 6, August: 7, September: 8, October: 8 };
+  // November's sheet adds the October column at index 9.
+  const PARTNERS_COL = { June: 5, July: 6, August: 7, September: 8, October: 8, November: 9 };
 
   function transformAdmissions(sheetRows, overrides, cumulativeCol) {
     const out = [];
