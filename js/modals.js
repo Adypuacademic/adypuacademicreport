@@ -199,15 +199,37 @@
       const img = document.getElementById('imageModalImg');
       const title = document.getElementById('imageModalTitle');
       if (!imgEl) return;
+      stopModalVideo();
+      img.style.display = '';
       img.src = imgEl.currentSrc || imgEl.src;
       img.alt = imgEl.alt || '';
       title.innerText = imgEl.alt || 'Image View';
       modal.style.display = 'block';
   }
 
+  // Videos play in the same viewer as images; the video stops and unloads on close
+  function openVideoModal(titleText, src) {
+      const video = document.getElementById('imageModalVideo');
+      document.getElementById('imageModalImg').style.display = 'none';
+      document.getElementById('imageModalTitle').innerText = titleText;
+      video.src = src;
+      video.style.display = 'block';
+      document.getElementById('imageModal').style.display = 'block';
+      video.play().catch(() => {});
+  }
+
+  function stopModalVideo() {
+      const video = document.getElementById('imageModalVideo');
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+      video.style.display = 'none';
+  }
+
   function closeImageModal() {
       document.getElementById('imageModal').style.display = 'none';
       document.getElementById('imageModalImg').src = '';
+      stopModalVideo();
   }
 
   window.onclick = function(event) {

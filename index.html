@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/dashboard.css?v=20261209">
+<link rel="stylesheet" href="css/dashboard.css?v=20261212">
 </head>
 <body>
 
@@ -539,20 +539,21 @@
     <h2 id="imageModalTitle" class="modal-title" style="margin-bottom: 15px; text-align: left;">Image View</h2>
     <div style="flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden;">
       <img id="imageModalImg" src="" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.25);">
+      <video id="imageModalVideo" controls playsinline preload="none" style="display: none; max-width: 100%; max-height: 100%; border-radius: 12px; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,0.25);"></video>
     </div>
   </div>
 </div>
 
 <!-- Load order matters: config -> schools -> carousel -> dashboard -> modals -> reports -> data-loader.
      Plain <script src>, NOT type="module" — inline onclick= handlers need these on window. -->
-<script src="js/config.js?v=20261209"></script>
-<script src="js/june-adapter.js?v=20261209"></script>
-<script src="js/schools.js?v=20261209"></script>
-<script src="js/carousel.js?v=20261209"></script>
-<script src="js/dashboard.js?v=20261209"></script>
-<script src="js/modals.js?v=20261209"></script>
-<script src="js/reports.js?v=20261209"></script>
-<script src="js/data-loader.js?v=20261209"></script>
+<script src="js/config.js?v=20261212"></script>
+<script src="js/june-adapter.js?v=20261212"></script>
+<script src="js/schools.js?v=20261212"></script>
+<script src="js/carousel.js?v=20261212"></script>
+<script src="js/dashboard.js?v=20261212"></script>
+<script src="js/modals.js?v=20261212"></script>
+<script src="js/reports.js?v=20261212"></script>
+<script src="js/data-loader.js?v=20261212"></script>
 <!-- "Back to ADYPU Compass" button and feedback note, shared by every ADYPU site. -->
 <script src="https://adypu.pages.dev/embed/compass-link.js" defer></script>
 </body>

@@ -223,19 +223,16 @@
       { src: 'assets/images/yerawada-bhoomi-poojan-oct-2026.jpeg', title: 'Bhoomi Poojan for the Prison Industry Sales Centre, Yerawada Jail', date: '22 October 2026', doc: OCT_NEWSLETTER, page: 11 },
       { src: 'assets/images/pitch-room-oct-2026.jpeg', title: 'The Pitch Room at ADYPU Incubator', date: '26 October 2026', doc: OCT_NEWSLETTER, page: 20 }
     ],
-    // Cropped from the November newsletter; slides open the newsletter on their page
+    // Ajeenkya sir first (from the ADYPU LinkedIn page), then the office's live-music photo and
+    // video and the main university events; the other newsletter events are in the bottom gallery
     November: [
+      { src: 'assets/images/ajeenkya-patil-ham-radio-club-nov-2026.jpg', title: 'Dr. Ajeenkya D Y Patil Visits the ADYPU Ham Radio Club', date: 'November 2026' },
+      { src: 'assets/images/ajeenkya-patil-loknetri-cohort-nov-2026.jpg', title: 'Dr. Ajeenkya D Y Patil with the First Loknetri Women\'s Leadership Cohort', date: 'November 2026' },
+      { src: 'assets/images/live-music-soe-dec-2026.jpg', title: 'Live Music Jam Outside the School of Engineering', date: '11 December 2026' },
+      { src: 'assets/images/live-music-soe-dec-2026-poster.jpg', video: 'assets/images/live-music-soe-dec-2026.mp4', title: 'Live Music Jam Outside the School of Engineering (Video)', date: '11 December 2026' },
       { src: 'assets/images/viksit-bharat-samvidhan-diwas-nov-2026.jpg', title: 'Viksit Bharat Yuva Samvad: Samvidhan Diwas Edition', date: '26 November 2026', doc: NOV_NEWSLETTER, page: 14 },
       { src: 'assets/images/constitution-day-nov-2026.jpg', title: 'Constitution Day Celebration', date: '26 November 2026', doc: NOV_NEWSLETTER, page: 10 },
-      { src: 'assets/images/blood-donation-camp-nov-2026.jpg', title: 'NSS Blood Donation Camp: 415 Blood Bags Collected', date: '2 November 2026', doc: NOV_NEWSLETTER, page: 22 },
-      { src: 'assets/images/design-unfold-nov-2026.jpg', title: 'Design Unfold: Creativity Meets Entrepreneurship', date: '3 November 2026', doc: NOV_NEWSLETTER, page: 13 },
-      { src: 'assets/images/law-yerawada-prison-visit-nov-2026.jpg', title: 'School of Law Visit to Yerawada Central Prison', date: '27 November 2026', doc: NOV_NEWSLETTER, page: 14 },
-      { src: 'assets/images/highway-planning-session-nov-2026.jpg', title: 'Session on Highway Planning, Design and Construction', date: '23 to 24 November 2026', doc: NOV_NEWSLETTER, page: 12 },
-      { src: 'assets/images/icn-goa-super-show-nov-2026.jpg', title: 'Pranay Mankar: 3rd Place at the ICN Goa Super-show', date: '30 October to 1 November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 25 },
-      { src: 'assets/images/west-zone-chess-nov-2026.jpg', title: 'West Zone Inter-University Chess (Men), Apex University, Jaipur', date: '24 to 28 November 2026', doc: NOV_NEWSLETTER, page: 25 },
-      { src: 'assets/images/west-zone-kabaddi-nov-2026.jpg', title: 'West Zone Inter-University Kabaddi (Men), Sagar', date: '13 to 18 November 2026', doc: NOV_NEWSLETTER, page: 24 },
-      { src: 'assets/images/project-aadhaar-diwali-nov-2026.jpg', title: 'NSS Project Aadhaar: Diwali at Matruchaya Balakashram', date: '5 November 2026', doc: NOV_NEWSLETTER, page: 22 },
-      { src: 'assets/images/creative-design-workshop-nov-2026.jpg', title: 'Character Design Workshop for iDoodle Education', date: '22 November 2026', doc: NOV_NEWSLETTER, page: 9 }
+      { src: 'assets/images/blood-donation-camp-nov-2026.jpg', title: 'NSS Blood Donation Camp: 415 Blood Bags Collected', date: '2 November 2026', doc: NOV_NEWSLETTER, page: 22 }
     ]
   };
   TOP_GALLERY.June = TOP_GALLERY.May;
@@ -287,7 +284,15 @@
       { src: 'assets/images/multani-maritime-book-nov-2026.jpg', title: 'Sukhvinder Kaur Multani: Book on Maritime Security and Geopolitics in Southeast Asia', date: 'Emerald Publishing, November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 16 },
       { src: 'assets/images/sedani-robotic-systems-book-nov-2026.jpg', title: 'Dr. C. M. Sedani: Book on Intelligent Robotic Systems for Security and Defence', date: 'Chyren Publication, November 2026', doc: NOV_NEWSLETTER, page: 19 },
       { src: 'assets/images/sos-quantum-book-chapter-nov-2026.jpg', title: 'School of Science Faculty: Book Chapter with IGI Global', date: 'November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 17 },
-      { src: 'assets/images/soe-scie-q2-paper-nov-2026.jpg', title: 'School of Engineering: Paper in an SCIE-Indexed Q2 Journal', date: '16 November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 19 }
+      { src: 'assets/images/soe-scie-q2-paper-nov-2026.jpg', title: 'School of Engineering: Paper in an SCIE-Indexed Q2 Journal', date: '16 November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 19 },
+      { src: 'assets/images/design-unfold-nov-2026.jpg', title: 'Design Unfold: Creativity Meets Entrepreneurship', date: '3 November 2026', doc: NOV_NEWSLETTER, page: 13 },
+      { src: 'assets/images/law-yerawada-prison-visit-nov-2026.jpg', title: 'School of Law Visit to Yerawada Central Prison', date: '27 November 2026', doc: NOV_NEWSLETTER, page: 14 },
+      { src: 'assets/images/highway-planning-session-nov-2026.jpg', title: 'Session on Highway Planning, Design and Construction', date: '23 to 24 November 2026', doc: NOV_NEWSLETTER, page: 12 },
+      { src: 'assets/images/icn-goa-super-show-nov-2026.jpg', title: 'Pranay Mankar: 3rd Place at the ICN Goa Super-show', date: '30 October to 1 November 2026', portrait: true, doc: NOV_NEWSLETTER, page: 25 },
+      { src: 'assets/images/west-zone-chess-nov-2026.jpg', title: 'West Zone Inter-University Chess (Men), Apex University, Jaipur', date: '24 to 28 November 2026', doc: NOV_NEWSLETTER, page: 25 },
+      { src: 'assets/images/west-zone-kabaddi-nov-2026.jpg', title: 'West Zone Inter-University Kabaddi (Men), Sagar', date: '13 to 18 November 2026', doc: NOV_NEWSLETTER, page: 24 },
+      { src: 'assets/images/project-aadhaar-diwali-nov-2026.jpg', title: 'NSS Project Aadhaar: Diwali at Matruchaya Balakashram', date: '5 November 2026', doc: NOV_NEWSLETTER, page: 22 },
+      { src: 'assets/images/creative-design-workshop-nov-2026.jpg', title: 'Character Design Workshop for iDoodle Education', date: '22 November 2026', doc: NOV_NEWSLETTER, page: 9 }
     ]
   };
   BOTTOM_GALLERY.June = BOTTOM_GALLERY.May;
@@ -304,13 +309,17 @@
     // A month without photos yet hides its gallery, like meetings do
     track.closest('.section').style.display = (slides || []).length ? '' : 'none';
     track.innerHTML = (slides || []).map(g => {
-      const open = g.doc
-        ? `openDocModal('${jsEsc(g.title)}', '${jsEsc(g.doc + (g.page ? '#page=' + g.page : ''))}')`
-        : `openImageModal(this.querySelector('img'))`;
+      // A slide with `video` shows its poster with a play badge and plays in the viewer
+      const open = g.video
+        ? `openVideoModal('${jsEsc(g.title)}', '${jsEsc(g.video)}')`
+        : g.doc
+          ? `openDocModal('${jsEsc(g.title)}', '${jsEsc(g.doc + (g.page ? '#page=' + g.page : ''))}')`
+          : `openImageModal(this.querySelector('img'))`;
       return `
       <div class="carousel-slide">
         <div class="slide-content" onclick="${open}">
           <img decoding="async" class="${g.portrait ? 'portrait' : ''}" src="${attrEsc(g.src)}" alt="${attrEsc(g.title)}" onerror="this.src='https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&amp;q=80';">
+          ${g.video ? '<span class="play-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>' : ''}
           <div class="carousel-caption"><h4>${g.title}</h4><p>${g.date}${g.page ? ` · Newsletter, p. ${g.page}` : ''}</p></div>
         </div>
       </div>`;
@@ -323,8 +332,8 @@
     renderGallery('carouselTrack2', TOP_GALLERY[month], resetCarousel2);
   }
 
-  // September's to November's slides are staff recognitions, so the heading says so for those months
-  const BOTTOM_GALLERY_TITLE = { September: 'Staff Achievements Gallery', October: 'Staff Achievements Gallery', November: 'Staff Achievements Gallery' };
+  // September's and October's slides are staff recognitions; November's mixes staff work and events
+  const BOTTOM_GALLERY_TITLE = { September: 'Staff Achievements Gallery', October: 'Staff Achievements Gallery', November: 'Staff Achievements and Campus Highlights' };
 
   function renderBottomGallery(month) {
     document.getElementById('bottom-gallery-title').textContent = BOTTOM_GALLERY_TITLE[month] || 'University Achievements Gallery';
@@ -334,9 +343,13 @@
   // ------------------------------------------
   // UPDATE RESULT TEXT BASED ON MONTH
   // ------------------------------------------
+  // Regular exam result per month; months not listed show 'Declared'. November's
+  // regular result is still being processed (the summer exam result stays declared).
+  const REGULAR_RESULT = { May: 'In Progress', November: 'In Process' };
+  const regularResultText = month => REGULAR_RESULT[month] || 'Declared';
+
   function updateResultText(month) {
-    const resultEl = document.getElementById('main-exam-prog');
-    resultEl.innerText = month === 'May' ? 'In Progress' : 'Declared';
+    document.getElementById('main-exam-prog').innerText = regularResultText(month);
   }
 
   // ------------------------------------------

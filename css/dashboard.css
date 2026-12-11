@@ -316,6 +316,8 @@ body {
 /* Tall source images (phone screenshots) would crop to an unreadable band under
    object-fit: cover, so show the whole frame and letterbox the gap instead. */
 .slide-content img.portrait { object-fit: contain; background: #f1f5f9; }
+.play-badge { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -75%); width: 56px; height: 56px; border-radius: 50%; background: rgba(15,23,42,.6); color: #fff; display: flex; align-items: center; justify-content: center; padding-left: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.3); pointer-events: none; transition: .2s; }
+.slide-content:hover .play-badge { background: var(--primary); }
 
 /* Non-clickable slides should not show hover effect */
 .slide-content.no-click { cursor: default; }

@@ -348,7 +348,7 @@
           const stu = getStudentAchievements();
           const fac = getFacultyAchievements();
           const uni = getUniversityAchievements();
-          let resultText = activeMonth === 'May' ? 'In Progress' : 'Declared';
+          let resultText = regularResultText(activeMonth);
           
           content += `
               <div class="cover-page">
