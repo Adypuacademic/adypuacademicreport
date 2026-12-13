@@ -120,7 +120,8 @@
         { name: 'ADYPU Newsletter', doc: OCT_NEWSLETTER }
       ],
       November: [
-        { name: 'ADYPU Newsletter', doc: NOV_NEWSLETTER }
+        { name: 'ADYPU Newsletter', doc: NOV_NEWSLETTER },
+        { name: 'Loknetri Inauguration: Felicitation and Chairman\'s Area', doc: 'assets/documents/loknetri-inauguration-felicitation-nov-2026.pdf' }
       ]
     }
   };
@@ -223,9 +224,14 @@
       { src: 'assets/images/yerawada-bhoomi-poojan-oct-2026.jpeg', title: 'Bhoomi Poojan for the Prison Industry Sales Centre, Yerawada Jail', date: '22 October 2026', doc: OCT_NEWSLETTER, page: 11 },
       { src: 'assets/images/pitch-room-oct-2026.jpeg', title: 'The Pitch Room at ADYPU Incubator', date: '26 October 2026', doc: OCT_NEWSLETTER, page: 20 }
     ],
-    // Ajeenkya sir first (from the ADYPU LinkedIn page), then the office's live-music photo and
-    // video and the main university events; the other newsletter events are in the bottom gallery
+    // Office photos first (Loknetri inauguration, 21 November, opens the felicitation sheet), then
+    // Ajeenkya sir's LinkedIn photos, the live-music photo and video and the main university events;
+    // the other newsletter events are in the bottom gallery
     November: [
+      { src: 'assets/images/loknetri-ajeenkya-patil-rakesh-jain-nov-2026.jpg', title: 'Dr. Ajeenkya D Y Patil and Dr. Rakesh Kumar Jain at the Loknetri Inauguration', date: '21 November 2026', doc: 'assets/documents/loknetri-inauguration-felicitation-nov-2026.pdf' },
+      { src: 'assets/images/exeter-christine-hughes-rakesh-jain-nov-2026.jpg', title: 'Dr. Christine Parkin Hughes, University of Exeter, with Dr. Rakesh Kumar Jain', date: 'November 2026' },
+      { src: 'assets/images/loknetri-cohort-chief-minister-nov-2026.jpg', title: 'Loknetri Cohort with Chief Minister Shri Devendra Fadnavis', date: 'November 2026' },
+      { src: 'assets/images/loknetri-inauguration-felicitation-nov-2026.jpg', title: 'Loknetri Inauguration: Felicitation on Stage', date: '21 November 2026', doc: 'assets/documents/loknetri-inauguration-felicitation-nov-2026.pdf' },
       { src: 'assets/images/ajeenkya-patil-ham-radio-club-nov-2026.jpg', title: 'Dr. Ajeenkya D Y Patil Visits the ADYPU Ham Radio Club', date: 'November 2026' },
       { src: 'assets/images/ajeenkya-patil-loknetri-cohort-nov-2026.jpg', title: 'Dr. Ajeenkya D Y Patil with the First Loknetri Women\'s Leadership Cohort', date: 'November 2026' },
       { src: 'assets/images/live-music-soe-dec-2026.jpg', title: 'Live Music Jam Outside the School of Engineering', date: '11 December 2026' },
